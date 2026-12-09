@@ -80,23 +80,9 @@ I enjoy exploring a problem from the hardware level—sensors, microcontrollers 
     </td>
     <td width="50%">
       <h3>🧠 Rendor Demo</h3>
-      <p>Project repository for an AI/ML application. Explore the source code and implementation details.</p>
+      <p>AI/ML project repository. Explore the source code and implementation details.</p>
       <p><strong>Focus:</strong> AI / ML · Python</p>
       <a href="https://github.com/Sumit-codes79/rendor-demo">View repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>💻 LeetCode</h3>
-      <p>Programming practice and solutions developed while strengthening problem-solving skills.</p>
-      <p><strong>Focus:</strong> Data Structures · Algorithms · C++</p>
-      <a href="https://github.com/Sumit-codes79/Leetcode">View repository →</a>
-    </td>
-    <td width="50%">
-      <h3>📘 NeetCode Submissions</h3>
-      <p>Synced coding submissions organised by topic and problem.</p>
-      <p><strong>Focus:</strong> DSA · Coding Practice</p>
-      <a href="https://github.com/Sumit-codes79/neetcode-submissions">View repository →</a>
     </td>
   </tr>
 </table>
@@ -128,7 +114,7 @@ I enjoy exploring a problem from the hardware level—sensors, microcontrollers 
 - Building IoT systems with sensor data acquisition and communication.
 - Applying machine learning to practical engineering problems.
 - Developing Python applications and AI-enabled backend workflows.
-- Improving DSA, debugging and software development practices.
+- Improving problem-solving, debugging and software development practices.
 
 ---
 
