@@ -89,25 +89,6 @@ I enjoy exploring a problem from the hardware level—sensors, microcontrollers 
 
 ---
 
-## 📊 GitHub at a Glance
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sumit-codes79&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sumit-codes79&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<img width="80%" src="https://streak-stats.demolab.com?user=Sumit-codes79&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
-## 🌌 Contribution Graph
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sumit-codes79&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
-</div>
-
----
-
 ## 🌱 What I'm Focusing On
 
 - Writing reliable embedded C/C++ and working with microcontrollers.
